@@ -1,4 +1,12 @@
-# **Delivery Insights Identifying Drivers of Delays**
+# **Delivery Insights: Identifying Drivers of Delays**
+
+> **TL;DR — What this found and what to do about it**
+>
+> Across 197,428 DoorDash orders, only 21.7% arrived on time. Market 1 lags Market 5 by 5.7 points (p < 0.001) — but for different structural reasons. Logistic regression shows Market 1 is **always weak** (OR ≈ 0.50 at zero busyness), while Market 5 is **fragile only during peaks** (OR ≈ 0.13 at high busyness). Same problem on the surface; different fix required.
+>
+> **Recommended actions:** Market 1 needs structural changes — operational audits on driver allocation, batching, and routing. Market 5 needs surge capacity — dynamic scheduling and pre-positioned dashers before peak hours. Simulated A/B tests showed that fixing a single ratio (busy or order-to-dasher) in isolation doesn't move the needle; combined interventions are required.
+>
+> **Power BI dashboard** in [`Dashboard/`](Dashboard/). Built with Python, pandas, SciPy, statsmodels.
 
 ---
 
